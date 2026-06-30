@@ -1,83 +1,27 @@
-<section class="section directory-section" id="directory">
-
-  <div class="section-heading">
-    <span class="section-kicker">Directory</span>
-
-    <h2>Find Trusted Local Businesses</h2>
-
-    <p>
-      Discover community-friendly services across Melton and Melbourne,
-      from food and family services to finance, property and wellbeing.
-    </p>
+<section class="section business-section" id="business" aria-labelledby="business-title">
+  <div class="section-heading split-heading">
+    <div>
+      <span class="section-kicker">Business Hub</span>
+      <h2 id="business-title">A warmer, more useful business directory.</h2>
+    </div>
+    <p>Make the directory feel like a trusted marketplace for women-owned and community-friendly businesses.</p>
   </div>
 
-  <div class="directory-search">
-    <input
-      type="search"
-      placeholder="Search businesses, services or categories..."
-      aria-label="Search directory">
-
-    <button type="button">Search</button>
+  <div class="business-toolbar">
+    <input type="search" id="businessSearch" placeholder="Search food, beauty, finance, property, education..." aria-label="Search businesses">
+    <div class="filter-chips" aria-label="Business categories">
+      <button data-filter="all" class="active">All</button>
+      <button data-filter="food">Food</button>
+      <button data-filter="beauty">Beauty</button>
+      <button data-filter="finance">Finance</button>
+      <button data-filter="events">Events</button>
+    </div>
   </div>
 
-  <div class="directory-categories">
-
-    <article class="directory-card">
-      <span class="directory-icon">🛒</span>
-      <h3>Indian Grocery</h3>
-      <p>Spices, fresh produce, Telugu essentials and household items.</p>
-      <a href="#">Explore Grocery Stores</a>
-    </article>
-
-    <article class="directory-card">
-      <span class="directory-icon">🍛</span>
-      <h3>Restaurants & Catering</h3>
-      <p>Restaurants, home catering, sweets, snacks and event food.</p>
-      <a href="#">Explore Food Services</a>
-    </article>
-
-    <article class="directory-card">
-      <span class="directory-icon">🛂</span>
-      <h3>Migration & Education</h3>
-      <p>Migration agents, education consultants and student support.</p>
-      <a href="#">Explore Consultants</a>
-    </article>
-
-    <article class="directory-card featured-directory">
-      <span class="directory-icon">🏡</span>
-      <h3>Property & Finance</h3>
-      <p>Real estate agents, mortgage brokers, finance and insurance support.</p>
-      <a href="#">Explore Property Services</a>
-    </article>
-
-    <article class="directory-card">
-      <span class="directory-icon">💄</span>
-      <h3>Beauty & Fashion</h3>
-      <p>Beauty salons, saree boutiques, jewellery, makeup and styling.</p>
-      <a href="#">Explore Beauty Services</a>
-    </article>
-
-    <article class="directory-card">
-      <span class="directory-icon">🩺</span>
-      <h3>Health & Wellbeing</h3>
-      <p>Doctors, allied health, women’s wellness and family care providers.</p>
-      <a href="#">Explore Health Services</a>
-    </article>
-
-    <article class="directory-card">
-      <span class="directory-icon">📸</span>
-      <h3>Photography & Events</h3>
-      <p>Photographers, decorators, DJs, venues and event service providers.</p>
-      <a href="#">Explore Event Services</a>
-    </article>
-
-    <article class="directory-card list-your-business">
-      <span class="directory-icon">⭐</span>
-      <h3>List Your Business</h3>
-      <p>Showcase your business to Telugu and multicultural families.</p>
-      <a href="#contact">Submit Business</a>
-    </article>
-
+  <div class="business-grid">
+    <article class="business-card" data-category="food"><span>Food</span><h3>Home Catering Spotlight</h3><p>Showcase local caterers with photos, suburb, contact and booking CTA.</p><a href="#contact">List a business</a></article>
+    <article class="business-card" data-category="beauty"><span>Beauty</span><h3>Beauty & Fashion</h3><p>Feature makeup artists, boutiques, jewellery and styling services.</p><a href="#contact">Get featured</a></article>
+    <article class="business-card" data-category="finance"><span>Finance</span><h3>Property & Finance</h3><p>Help members find trusted brokers, agents and financial advisers.</p><a href="#contact">Submit details</a></article>
+    <article class="business-card" data-category="events"><span>Events</span><h3>Event Services</h3><p>Photographers, decorators, DJs, venues and cultural event suppliers.</p><a href="#contact">Join the hub</a></article>
   </div>
-
 </section>
